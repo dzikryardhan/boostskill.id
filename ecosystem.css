@@ -1,0 +1,37 @@
+/* Ecosystem V1 — extends the existing BoostSkill design system. */
+[hidden]{display:none!important}
+.skip{position:absolute;left:1rem;top:-100px;background:var(--gold);padding:12px;z-index:1000;color:var(--ink)}.skip:focus{top:8px}
+.ecosystem-header{background:var(--ink);position:sticky;top:0;z-index:50;border-bottom:1px solid #ffffff22;color:white}
+.eco-nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}
+.eco-brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:white;font:700 21px var(--display)}.eco-brand img{object-fit:contain}
+#eco-menu{display:flex;align-items:center;gap:25px}#eco-menu a{color:var(--on-dark);text-decoration:none;font-size:14px;font-weight:600;padding:10px 0}#eco-menu a:hover,#eco-menu a[aria-current=page]{color:var(--gold)}
+#eco-menu .eco-contact{padding:10px 18px;background:var(--gold);color:var(--ink);border-radius:8px}
+.eco-toggle{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:8px;padding:9px 12px;font:inherit}
+.eco-hero,.eco-page-hero{background:var(--ink);color:var(--on-dark);padding:72px 0 76px}
+.eco-hero-grid{display:grid;grid-template-columns:1.13fr .87fr;align-items:center;gap:56px}
+.eco-kicker{font-weight:700;letter-spacing:.055em;font-size:14px;color:var(--gold);margin:0 0 12px}
+.eco-hero h1,.eco-page-hero h1{font-size:clamp(36px,5.5vw,70px);line-height:1.08;letter-spacing:-.045em}
+.eco-hero h1 em{font-style:normal;color:var(--gold)}
+.eco-lead{font-size:clamp(17px,2vw,20px);max-width:650px;color:var(--mu-dark);margin:20px 0 26px}
+.eco-actions{display:flex;flex-wrap:wrap;gap:12px}
+.eco-primary,.eco-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;gap:8px;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none}
+.eco-primary{background:var(--gold);color:var(--ink)}.eco-primary:hover{background:#ffe18a}.eco-secondary{border:1px solid #ffffff66;color:white}.eco-secondary:hover{border-color:var(--gold)}
+.eco-hero-visual{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:12px;padding:12px;background:var(--violet);border:1px solid #ffffff24;border-radius:20px}
+.eco-photo{position:relative;min-height:330px;overflow:hidden;border-radius:12px;background:var(--panel)}.eco-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;position:absolute;inset:0}.eco-photo>div{position:absolute;bottom:0;left:0;right:0;padding:40px 14px 14px;background:linear-gradient(transparent,#140a2eea);display:grid}.eco-photo span{font-size:12px;color:var(--mu-dark)}
+.eco-tutor{display:grid;gap:12px}.eco-tutor img{width:100%;height:159px;object-fit:cover;object-position:50% 20%;border-radius:12px;background:var(--panel)}
+.eco-visual-note{grid-column:1/-1;font-size:13px;color:var(--on-dark);padding:2px 4px}
+.eco-overview,.eco-next{background:#faf8ff;color:var(--tx);padding:64px 0}
+.eco-next{background:#f0ebfa}.eco-overview .eco-kicker{color:var(--pur)}
+.eco-section-title{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:end;margin-bottom:28px}.eco-section-title>p{color:var(--mu);margin:0;max-width:420px}
+.eco-div-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.eco-division{display:flex;flex-direction:column;background:white;text-decoration:none;color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:226px;transition:border-color .2s,transform .2s}
+.eco-division:hover{border-color:var(--pur);transform:translateY(-2px)}.eco-index{font-weight:700;color:var(--pur);font-size:12px;letter-spacing:.1em}.eco-division h3{font-size:23px;margin:8px 0 0}.eco-division p{margin:4px 0 12px;font-size:14px;color:var(--mu)}.eco-division .eco-sub{font-weight:700;color:var(--tx);margin-bottom:2px}.eco-division b{font-size:13px;color:var(--pur);margin-top:auto}
+.eco-page-hero{padding:56px 0 64px}.eco-page-hero h1{max-width:800px}.eco-back{display:inline-block;color:var(--mu-dark);margin-bottom:26px;text-decoration:none;font-size:14px}
+.eco-detail-grid,.eco-app-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}.eco-detail,.eco-app{background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.eco-detail h3,.eco-app h3{font-size:20px}.eco-detail p,.eco-app p{color:var(--mu);margin:9px 0 0;font-size:14px}
+.eco-app{display:flex;gap:14px;align-items:flex-start}.eco-app-icon{background:var(--lav);color:var(--pur);width:48px;height:48px;display:grid;place-items:center;border-radius:10px;font:800 16px var(--display);flex:none}.eco-status{font-size:11px;font-weight:700;color:var(--mu);display:block;margin-bottom:4px}
+.eco-filters{margin-top:24px;display:grid;gap:10px}.eco-filters label{font-weight:700}.eco-filters input{width:min(100%,480px);padding:12px;border:1px solid #a99ac8;border-radius:8px;background:white;color:var(--tx);font:inherit}.eco-chips{display:flex;flex-wrap:wrap;gap:8px}.eco-chips button{font:600 14px var(--body);padding:8px 14px;background:white;border:1px solid #a99ac8;border-radius:20px;color:var(--tx);cursor:pointer}.eco-chips button[aria-pressed=true]{background:var(--violet);color:white;border-color:var(--violet)}
+.eco-note{padding:16px;background:var(--lav);border-left:4px solid var(--pur);color:var(--tx);border-radius:4px;margin:20px 0 0}
+.eco-footer{background:var(--ink);color:var(--mu-dark);padding:48px 0 20px}.eco-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}.eco-footer h3{font-size:16px;color:white;margin:0 0 12px}.eco-footer a:not(.eco-brand){display:block;color:var(--mu-dark);font-size:14px;margin:6px 0;text-decoration:none}.eco-footer a:hover{text-decoration:underline}.eco-copyright{margin:30px 0 0;padding-top:20px;border-top:1px solid #ffffff22;font-size:12px}
+@media(max-width:900px){.eco-hero-grid{gap:30px}.eco-div-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.eco-app-grid,.eco-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.eco-toggle{display:block}#eco-menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:14px 20px 20px;flex-direction:column;align-items:stretch;gap:4px;border-bottom:1px solid #ffffff33}#eco-menu.is-open{display:flex}#eco-menu a{padding:10px 8px}}
+@media(max-width:600px){.eco-hero,.eco-page-hero{padding:44px 0}.eco-hero-grid,.eco-section-title{grid-template-columns:1fr;gap:24px}.eco-photo{min-height:244px}.eco-tutor img{height:116px}.eco-div-grid,.eco-detail-grid,.eco-app-grid{grid-template-columns:1fr}.eco-division{min-height:0;padding:18px}.eco-overview,.eco-next{padding:44px 0}.eco-footer-grid{grid-template-columns:1fr 1fr;gap:24px}.eco-footer-grid>div:first-child{grid-column:1/-1}.eco-brand{font-size:18px}.eco-nav{min-height:66px}.eco-actions a{width:100%}}
+@media(prefers-reduced-motion:reduce){.eco-division{transition:none}.eco-division:hover{transform:none}}
