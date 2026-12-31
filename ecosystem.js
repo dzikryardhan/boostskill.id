@@ -11,7 +11,7 @@
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && nav.classList.contains('is-open')) { close(); button.focus(); }
     });
-    window.matchMedia('(min-width: 901px)').addEventListener('change', close);
+    window.matchMedia('(min-width: 1181px)').addEventListener('change', close);
   }
   const search = document.getElementById('app-search');
   if (!search) return;
@@ -25,8 +25,10 @@
       card.hidden = !((category === 'all' || card.dataset.category === category) && card.dataset.search.toLowerCase().includes(query));
       if (!card.hidden) found++;
     });
-    document.getElementById('app-count').textContent = found + ' aplikasi dan proyek';
+    document.getElementById('app-count').textContent = found + ' aplikasi';
     document.getElementById('app-empty').hidden = found !== 0;
+    const concepts = document.getElementById('concept-list');
+    if (concepts) { const matching = cards.some(c => c.classList.contains('concept') && !c.hidden); concepts.hidden = !matching; if (query || category !== 'all') concepts.open = matching; else concepts.open = false; }
   }
   filters.forEach(btn => btn.addEventListener('click', () => {
     category = btn.dataset.appFilter;

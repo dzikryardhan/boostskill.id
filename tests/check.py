@@ -29,5 +29,9 @@ for name in ('index.html','academy/index.html'):
  for program in ['Public Speaking','MC Class','Duta Training','English Academy','Arabic Academy',"Qur'an Academy",'Personal Branding','Leadership']:assert program in p
  assert p.count('class="pcard"')==8
  assert '[Isi testimoni peserta]' not in p and '[Logo mitra]' not in p
-assert (ROOT/'apps/index.html').read_text().count('class="eco-app"')==11
-print(f'PASS: {len(pages)} pages; headings, unique IDs, local links and anchors, 8 legacy programs, 11 app cards, no fake placeholders')
+assert (ROOT/'apps/index.html').read_text().count('data-featured="true"')==5
+print(f'PASS: {len(pages)} pages; headings, unique IDs, local links and anchors, 8 legacy programs, 5 featured apps, no fake placeholders')
+
+assert (ROOT/"apps/index.html").read_text().count('class="eco-app concept"')==7
+assert "eco-photo" not in (ROOT/"index.html").read_text()
+assert "Foto Dzikry" in (ROOT/"index.html").read_text()
