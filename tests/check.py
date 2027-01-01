@@ -27,10 +27,14 @@ for name in ('index.html','academy/index.html'):
  p=(ROOT/name).read_text()
  for id in ['program','jadwal','konsultasi','pengajar','faq','testimoni','mitra','reqForm','cForm']:assert f'id="{id}"' in p
  for program in ['Public Speaking','MC Class','Duta Training','English Academy','Arabic Academy',"Qur'an Academy",'Personal Branding','Leadership']:assert program in p
- assert p.count('class="pcard"')==8
+ assert p.count('class="pcard"')==16
+ for item in ['AI &amp; Automation','Sales &amp; Customer Relationship','Digital Marketing','Content Creation','Web &amp; Apps Development','Data &amp; Spreadsheet','Entrepreneurship &amp; Digital Business','Career &amp; Professional Skills','Self-paced Learning','Live Class (Reguler)','Bootcamp','Private Class','In-house Training']:
+  assert item in p,(name,item)
+ assert p.count('data-program=')==16
+ assert p.count('name="tipe"')==5
  assert '[Isi testimoni peserta]' not in p and '[Logo mitra]' not in p
 assert (ROOT/'apps/index.html').read_text().count('data-featured="true"')==5
-print(f'PASS: {len(pages)} pages; headings, unique IDs, local links and anchors, 8 legacy programs, 5 featured apps, no fake placeholders')
+print(f'PASS: {len(pages)} pages; headings, unique IDs, local links and anchors, 16 programs including 8 legacy programs, 5 featured apps, no fake placeholders')
 
 assert (ROOT/"apps/index.html").read_text().count('class="eco-app concept"')==7
 assert "eco-photo" not in (ROOT/"index.html").read_text()
