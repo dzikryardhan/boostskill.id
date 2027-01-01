@@ -1,2 +1,6 @@
 wrangler.jsonc
 README.md
+.git
+.gitignore
+docs/
+tests/
