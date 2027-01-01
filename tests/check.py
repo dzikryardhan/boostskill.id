@@ -35,3 +35,7 @@ print(f'PASS: {len(pages)} pages; headings, unique IDs, local links and anchors,
 assert (ROOT/"apps/index.html").read_text().count('class="eco-app concept"')==7
 assert "eco-photo" not in (ROOT/"index.html").read_text()
 assert "Foto Dzikry" in (ROOT/"index.html").read_text()
+
+for p in [ROOT/"index.html",ROOT/"apps/index.html",ROOT/"store/index.html"]:
+ s=p.read_text();assert "OurPathway" in s and "Dayfold" not in s
+ assert "https://dayfold.dzikryardhann.workers.dev/" in s
