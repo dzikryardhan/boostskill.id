@@ -11,3 +11,5 @@ Static site for BoostSkill, using the existing brand and eight legacy training p
 - Remaining ideas are in a compact expandable roadmap. Home remains a full-length page with all legacy training, schedule, FAQ and coach information.
 - Store: edit `store/catalog.js` with seller-confirmed profile and products (name, description, priceLabel, checkout). Only valid HTTPS Lynk.id product links are rendered; no fake prices or checkout links. This is a link-out integration, not payment confirmation, entitlement or webhook integration.
 - No production deployment or paid plan change is part of this update.
+
+- Official storefront: https://lynk.id/boostskillid (public profile confirmed; product listings not visible at verification).
