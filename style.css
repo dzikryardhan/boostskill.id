@@ -262,3 +262,11 @@ legend{padding:0;font-weight:700;font-size:14px;color:var(--tx);margin-bottom:10
 .partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
 .logo-slot{height:96px;border-radius:18px;background:var(--white);display:grid;place-items:center;color:var(--mu);font-weight:600;font-size:14px}
 @media (max-width:600px){.req,.cform{padding:20px}.hero-logo{width:104px}}
+
+/* Academy expansion: keep distinct learning tracks and accessible requests. */
+.t-digital{background:#145ba4;color:#fff}
+.t-business{background:#08765b;color:#fff}
+.t-creative{background:#a72b6b;color:#fff}
+.academy-interest{font-weight:600;color:#69516a;font-size:.8rem}
+.academy-select{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem .85rem;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--pur);font-weight:700;min-height:44px}
+.academy-select:hover,.academy-select:focus-visible{background:#eee8ff;border-color:var(--pur)}
